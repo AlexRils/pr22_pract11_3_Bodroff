@@ -1,0 +1,10 @@
+C:\Бодров Пр-22\pr22_1_pract11_3_Bodroff\bin\Debug\pr22_1_pract11_3_Bodroff.exe.config
+C:\Бодров Пр-22\pr22_1_pract11_3_Bodroff\bin\Debug\pr22_1_pract11_3_Bodroff.exe
+C:\Бодров Пр-22\pr22_1_pract11_3_Bodroff\bin\Debug\pr22_1_pract11_3_Bodroff.pdb
+C:\Бодров Пр-22\pr22_1_pract11_3_Bodroff\obj\Debug\pr22_1_pract11_3_Bodroff.csproj.AssemblyReference.cache
+C:\Бодров Пр-22\pr22_1_pract11_3_Bodroff\obj\Debug\pr22_1_pract11_3_Bodroff.Form1.resources
+C:\Бодров Пр-22\pr22_1_pract11_3_Bodroff\obj\Debug\pr22_1_pract11_3_Bodroff.Properties.Resources.resources
+C:\Бодров Пр-22\pr22_1_pract11_3_Bodroff\obj\Debug\pr22_1_pract11_3_Bodroff.csproj.GenerateResource.cache
+C:\Бодров Пр-22\pr22_1_pract11_3_Bodroff\obj\Debug\pr22_1_pract11_3_Bodroff.csproj.CoreCompileInputs.cache
+C:\Бодров Пр-22\pr22_1_pract11_3_Bodroff\obj\Debug\pr22_1_pract11_3_Bodroff.exe
+C:\Бодров Пр-22\pr22_1_pract11_3_Bodroff\obj\Debug\pr22_1_pract11_3_Bodroff.pdb

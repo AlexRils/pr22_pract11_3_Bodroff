@@ -1,0 +1,30 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.33130.400
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "pr22_1_pract11_3_Bodroff", "pr22_1_pract11_3_Bodroff.csproj", "{69F1888C-CF7F-49EE-871A-7F999E7B49F3}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{F72D65D8-2BEE-44C4-B17D-3C0CC48A6E0E}"
+	ProjectSection(SolutionItems) = preProject
+		Class1.cs = Class1.cs
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{69F1888C-CF7F-49EE-871A-7F999E7B49F3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{69F1888C-CF7F-49EE-871A-7F999E7B49F3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{69F1888C-CF7F-49EE-871A-7F999E7B49F3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{69F1888C-CF7F-49EE-871A-7F999E7B49F3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8DE3F578-B302-43D7-B0A6-79FCD9218636}
+	EndGlobalSection
+EndGlobal
